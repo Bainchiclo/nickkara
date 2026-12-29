@@ -50,7 +50,7 @@
       "fileName": "3.jpg",
       "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/3.jpg"
     },
-        {
+    {
       "folder": "idx",
       "fileName": "shubidx",
       "url": "https://github.com/jpdcs/SongHub-Android/releases/download/Songfile_47998/shubidx"
@@ -59,6 +59,11 @@
       "folder": "idx",
       "fileName": "shubblob",
       "url": "https://github.com/jpdcs/SongHub-Android/releases/download/Songfile_47998/shubblob"
+    },
+    {
+      "folder": "songs",
+      "fileName": "songs.zip",
+      "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/songs.zip"
     }
   ]
 }
