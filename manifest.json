@@ -2,8 +2,13 @@
   "files": [
     {
       "folder": "sound",
-      "fileName": "soundfont.sf2",
+      "fileName": "Songhub.sf2",
       "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/songhub.sf2"
+    },
+    {
+      "folder": "sound",
+      "fileName": "SoftSynth.sf2",
+      "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/SoftSynth.sf2"
     },
     {
       "folder": "bgv/Nature",
