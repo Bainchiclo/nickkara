@@ -11,6 +11,21 @@
       "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/SoftSynth.sf2"
     },
     {
+      "folder": "sound",
+      "fileName": "DreamSam.sf2",
+      "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/DreamSam.sf2"
+    },
+    {
+      "folder": "sound",
+      "fileName": "KaraokeKing.sf2",
+      "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/Karaoking.sf2"
+    },
+    {
+      "folder": "sound",
+      "fileName": "Megasoundfont.sf2",
+      "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/Megasoundfont.sf2"
+    },
+    {
       "folder": "bgv/Nature",
       "fileName": "Video1.mp4",
       "url": "https://github.com/Bainchiclo/nickkara/releases/download/100/Video1.mp4"
